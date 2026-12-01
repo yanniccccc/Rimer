@@ -99,6 +99,9 @@ header.header-hidden{transform:translateY(-100%);opacity:0;pointer-events:none}
 .about-visual{background:#edf1e8}
 .about-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
 
+.faq{padding-top:95px}
+@media(max-width:720px){.faq{padding-top:75px}}
+
 /* Quiet entrance and interaction motion */
 @media(prefers-reduced-motion:no-preference){
   @keyframes soft-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
