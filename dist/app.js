@@ -65,27 +65,8 @@ if(contactForm){
  });
 }
 
-const copyInvitationCode=document.querySelector('#copy-invitation-code');
-if(copyInvitationCode){
- copyInvitationCode.addEventListener('click',async()=>{
-  const code=document.querySelector('#invitation-code');
-  const status=document.querySelector('#copy-code-status');
-  try{
-   await navigator.clipboard.writeText(code.textContent.trim());
-   status.textContent='Code kopiert.';
-  }catch{
-   const selection=window.getSelection();
-   const range=document.createRange();
-   range.selectNodeContents(code);
-   selection.removeAllRanges();
-   selection.addRange(range);
-   status.textContent='Code markiert. Bitte manuell kopieren.';
-  }
- });
-}
-
 if('IntersectionObserver' in window&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
- const revealItems=document.querySelectorAll('.principles>*, .section-top, .service-card, .about-visual, .about-copy, .process-heading, .journey-steps li, .process-assurance, .app-section-copy, .app-code-card, .faq>div:first-child, .questions details, .contact-intro, .contact-form, footer');
+ const revealItems=document.querySelectorAll('.principles>*, .section-top, .service-card, .about-visual, .about-copy, .process-heading, .journey-steps li, .process-assurance, .app-section-copy, .faq>div:first-child, .questions details, .contact-intro, .contact-form, footer');
  const revealObserver=new IntersectionObserver((entries,observer)=>{
   entries.forEach(entry=>{
    if(entry.isIntersecting){

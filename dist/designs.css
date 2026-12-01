@@ -23,8 +23,8 @@ html[data-design] header{background:var(--paper)}
 html[data-design] header.header-scrolled{box-shadow:0 5px 18px #172e4d14}
 html[data-design] :is(h1,h2,h3){font-family:var(--design-heading);font-weight:var(--design-weight)}
 html[data-design] :is(em,.monogram span,.icon){color:var(--design-accent)}
-html[data-design] :is(.button,.app-code-row button){background:var(--green);border-color:var(--green);color:#fff;border-radius:var(--design-radius)}
-html[data-design] :is(.button,.app-code-row button):hover{background:var(--design-accent);color:#fff}
+html[data-design] .button{background:var(--green);border-color:var(--green);color:#fff;border-radius:var(--design-radius)}
+html[data-design] .button:hover{background:var(--design-accent);color:#fff}
 html[data-design] :is(nav a,.text-link):hover{color:var(--design-accent)}
 html[data-design] :is(.text-link,.form-help a){border-color:var(--design-border);color:var(--green)}
 html[data-design] .principles>span:before{color:var(--design-accent)}
@@ -39,10 +39,6 @@ html[data-design] .journey-steps li:first-child .journey-number{background:var(-
 html[data-design] .journey-steps li:before{background:var(--design-border)}
 html[data-design] :is(.process-assurance,.contact-form){background:var(--design-soft);border-color:var(--line);border-radius:var(--design-radius)}
 html[data-design] .process-assurance svg{color:var(--design-accent)}
-html[data-design] .app-code-card{background:var(--design-card);border-color:var(--line);border-radius:var(--design-radius);box-shadow:var(--design-shadow)}
-html[data-design] .app-code-icon{background:var(--design-soft);color:var(--green);border-radius:var(--design-radius)}
-html[data-design] .app-code-row{background:var(--paper);border-color:var(--design-border);border-radius:var(--design-radius)}
-html[data-design] .app-code-status{color:var(--design-accent)}
 html[data-design] .form-field :is(input,select,textarea){background:var(--design-card);border-color:var(--design-border);border-radius:var(--design-radius)}
 html[data-design] .form-field :is(input,textarea)::placeholder{color:var(--muted)}
 html[data-design] .form-field :is(input,select,textarea):focus-visible{outline-color:var(--design-accent);border-color:var(--design-accent)}
@@ -61,7 +57,7 @@ html[data-design="nord"] .brand{letter-spacing:1.2px}
 html[data-design="nord"] .service-card .icon{background:var(--design-soft);border-radius:14px;width:62px;height:62px;display:grid;place-items:center;font-size:33px}
 html[data-design="nord"] .about-visual{box-shadow:0 20px 40px #17365315}
 html[data-design="nord"] .questions details{background:var(--design-card);border:1px solid var(--line);border-radius:12px;padding:21px 22px;margin-bottom:12px}
-html[data-design="nord"] :is(.button,.app-code-row button){border-radius:999px}
+html[data-design="nord"] .button{border-radius:999px}
 
 /* Atelier: ivory paper, editorial rules and muted plum accents. */
 html[data-design="atelier"] h1{letter-spacing:-.045em}
@@ -71,15 +67,14 @@ html[data-design="atelier"] .service-card{border:0;border-top:2px solid var(--de
 html[data-design="atelier"] .about-visual{border-radius:140px 140px 3px 3px}
 html[data-design="atelier"] .journey-number{background:transparent;font-family:Georgia,serif;font-size:28px;border-width:0 0 1px;border-radius:0}
 html[data-design="atelier"] .journey-steps li:first-child .journey-number{background:transparent;color:var(--design-accent);border-color:var(--design-accent)}
-html[data-design="atelier"] .app-code-card{border-top:3px solid var(--design-accent)}
 html[data-design="atelier"] .contact-form{background:var(--design-card);border-top:3px solid var(--design-accent)}
 
 /* Kontur: crisp geometry, dark ink, lime highlights and offset shadows. */
 html[data-design="kontur"] :is(h1,h2){letter-spacing:-.055em}
 html[data-design="kontur"] h1{font-size:clamp(48px,5.25vw,76px);line-height:1.08}
 html[data-design="kontur"] em{font-style:normal;color:var(--ink);background:linear-gradient(transparent 62%,var(--lime) 62%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
-html[data-design="kontur"] :is(.button,.app-code-row button){background:var(--lime);color:var(--ink);border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:600}
-html[data-design="kontur"] :is(.button,.app-code-row button):hover{background:#e5f4b7;color:var(--ink)}
+html[data-design="kontur"] .button{background:var(--lime);color:var(--ink);border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:600}
+html[data-design="kontur"] .button:hover{background:#e5f4b7;color:var(--ink)}
 html[data-design="kontur"] .service-card{border:1px solid var(--ink)}
 html[data-design="kontur"] .service-card .icon{color:var(--ink)}
 html[data-design="kontur"] .about-visual{border:1px solid var(--ink);box-shadow:var(--design-shadow)}
@@ -88,7 +83,6 @@ html[data-design="kontur"] .journey-steps li:first-child .journey-number{backgro
 html[data-design="kontur"] .process-assurance{border-left:5px solid var(--ink)}
 html[data-design="kontur"] .questions details{border-bottom:1px solid var(--ink)}
 html[data-design="kontur"] .questions summary{font-weight:600}
-html[data-design="kontur"] .app-code-card{border:1px solid var(--ink)}
 html[data-design="kontur"] .contact-form{border:1px solid var(--ink);box-shadow:var(--design-shadow)}
 
 @media(max-width:720px){

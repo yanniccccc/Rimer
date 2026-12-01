@@ -67,20 +67,11 @@
 .contact .form-status[data-state="error"]{color:#a0342b}
 
 /* Digital insurance app */
-.app-section{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(290px,.85fr);gap:8%;align-items:center;background:#edf1e8}
+.app-section{background:#edf1e8}
 .app-section h2{font-size:clamp(39px,4vw,56px)}.app-section h2 em{color:#758b61}
-.app-section-copy>p{max-width:540px;color:var(--muted);line-height:1.85;margin:24px 0 28px}
+.app-section-copy>p{max-width:640px;color:var(--muted);line-height:1.85;margin:24px 0 28px}
 .app-section .button{min-width:225px}.app-external-note{display:block;color:var(--muted);font-size:12px;margin-top:11px}
-.app-code-card{background:#fff;border:1px solid #d9e2d4;border-radius:8px;padding:32px;box-shadow:0 12px 36px #173e320c}
-.app-code-icon{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:12px;background:#eaf0e2;color:var(--green)}.app-code-icon svg{width:27px;height:27px}
-.app-code-label{font-size:13px;color:var(--muted);margin:27px 0 3px}.app-code-card h3{font-size:28px;margin:0 0 20px}
-.app-code-row{display:flex;align-items:center;justify-content:space-between;gap:15px;border:1px solid #cbd8c3;background:#f8faf6;border-radius:5px;padding:11px 12px 11px 18px}
-.app-code-row code{font:500 27px/1.1 Arial,Helvetica,sans-serif;letter-spacing:3px;color:var(--green);user-select:all}
-.app-code-row button{border:0;border-radius:4px;background:var(--green);color:#fff;padding:10px 13px;font-size:13px;white-space:nowrap}.app-code-row button:hover{background:#2e5847}
-.app-code-status{min-height:22px;font-size:13px;color:#4c6b42;margin:10px 0 0}
-@media(max-width:900px){.app-section{grid-template-columns:1fr 1fr;gap:35px}.app-code-card{padding:25px}.app-code-row{flex-wrap:wrap}.app-code-row button{width:100%}}
-@media(max-width:720px){.app-section{grid-template-columns:1fr;gap:28px}.app-section-copy>p{margin:18px 0 24px}.app-code-card{padding:25px}.app-code-row{flex-wrap:nowrap}.app-code-row button{width:auto}}
-@media(max-width:390px){.app-code-row{flex-wrap:wrap}.app-code-row button{width:100%}}
+@media(max-width:720px){.app-section-copy>p{margin:18px 0 24px}}
 
 @media(min-width:721px){header>nav{margin-left:auto}}
 
