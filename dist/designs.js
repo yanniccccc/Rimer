@@ -3,7 +3,7 @@
   {id:'original',name:'Original',description:'Salbei · klassisch'},
   {id:'nord',name:'Nord',description:'Blau · klar'},
   {id:'atelier',name:'Atelier',description:'Pflaume · elegant'},
-  {id:'kontur',name:'Kontur',description:'Limette · markant'}
+  {id:'kontur',name:'Kontur',description:'Kobalt · markant'}
  ];
  const readDesign = () => {
   const value = new URL(location.href).searchParams.get('design');

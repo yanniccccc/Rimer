@@ -12,9 +12,9 @@ html[data-design="atelier"]{
  --design-heading:Georgia,'Times New Roman',serif;--design-weight:400;
 }
 html[data-design="kontur"]{
- --green:#222e2b;--ink:#222e2b;--muted:#59655f;--paper:#f8f9f1;--line:#a9b5a6;--lime:#d5ee74;
- --design-accent:#4f651e;--design-soft:#e9eddf;--design-card:#fff;--design-hover:#e5f4b7;
- --design-border:#6e7d6a;--design-radius:0px;--design-shadow:5px 5px 0 #222e2b;
+ --green:#2448cf;--ink:#202431;--muted:#606674;--paper:#fafbfc;--line:#c5cbd6;--lime:#dce4ff;
+ --design-accent:#2448cf;--design-soft:#edf0f5;--design-card:#fff;--design-hover:#e4e9f4;
+ --design-border:#8994aa;--design-radius:0px;--design-shadow:5px 5px 0 #202431;
  --design-heading:Arial,Helvetica,sans-serif;--design-weight:700;
 }
 
@@ -69,12 +69,12 @@ html[data-design="atelier"] .journey-number{background:transparent;font-family:G
 html[data-design="atelier"] .journey-steps li:first-child .journey-number{background:transparent;color:var(--design-accent);border-color:var(--design-accent)}
 html[data-design="atelier"] .contact-form{background:var(--design-card);border-top:3px solid var(--design-accent)}
 
-/* Kontur: crisp geometry, dark ink, lime highlights and offset shadows. */
+/* Kontur: crisp geometry, cobalt accents, cool grey and offset shadows. */
 html[data-design="kontur"] :is(h1,h2){letter-spacing:-.055em}
 html[data-design="kontur"] h1{font-size:clamp(48px,5.25vw,76px);line-height:1.08}
 html[data-design="kontur"] em{font-style:normal;color:var(--ink);background:linear-gradient(transparent 62%,var(--lime) 62%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
-html[data-design="kontur"] .button{background:var(--lime);color:var(--ink);border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:600}
-html[data-design="kontur"] .button:hover{background:#e5f4b7;color:var(--ink)}
+html[data-design="kontur"] .button{background:var(--green);color:#fff;border:1px solid var(--ink);box-shadow:3px 3px 0 var(--ink);font-weight:600}
+html[data-design="kontur"] .button:hover{background:#1b36a4;color:#fff}
 html[data-design="kontur"] .service-card{border:1px solid var(--ink)}
 html[data-design="kontur"] .service-card .icon{color:var(--ink)}
 html[data-design="kontur"] .about-visual{border:1px solid var(--ink);box-shadow:var(--design-shadow)}
@@ -115,7 +115,7 @@ html[data-design="kontur"] .contact-form{border:1px solid var(--ink);box-shadow:
 .design-swatches[data-palette="original"] i:nth-child(1){background:#173e32}.design-swatches[data-palette="original"] i:nth-child(2){background:#9eae83}.design-swatches[data-palette="original"] i:nth-child(3){background:#fafbf8}
 .design-swatches[data-palette="nord"] i:nth-child(1){background:#2456a6}.design-swatches[data-palette="nord"] i:nth-child(2){background:#d6e6fa}.design-swatches[data-palette="nord"] i:nth-child(3){background:#f7faff}
 .design-swatches[data-palette="atelier"] i:nth-child(1){background:#57435e}.design-swatches[data-palette="atelier"] i:nth-child(2){background:#c8c9c1}.design-swatches[data-palette="atelier"] i:nth-child(3){background:#faf9f6}
-.design-swatches[data-palette="kontur"] i:nth-child(1){background:#222e2b}.design-swatches[data-palette="kontur"] i:nth-child(2){background:#d5ee74}.design-swatches[data-palette="kontur"] i:nth-child(3){background:#f8f9f1}
+.design-swatches[data-palette="kontur"] i:nth-child(1){background:#202431}.design-swatches[data-palette="kontur"] i:nth-child(2){background:#2448cf}.design-swatches[data-palette="kontur"] i:nth-child(3){background:#edf0f5}
 html .design-switcher button:focus-visible{outline:2px solid #375447;outline-offset:3px}
 @media(max-width:480px){.design-switcher{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));width:244px}.design-toggle{padding:10px 12px}.design-switcher .design-option{padding:8px}}
 @media print{.design-switcher{display:none}}
